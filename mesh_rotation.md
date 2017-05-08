@@ -8,7 +8,7 @@ rotate all "visuals" (all meshes) with a parameter. The easiest is to use a laun
 adjusting parameters ``visual_corr_axis_x/y/z/angle``
 as described in the following.
 
-###For urdf_viewer
+### For urdf_viewer
 
 Run the launch file with ``roslaunch <your-package> urdf_viewer.launch``
 
