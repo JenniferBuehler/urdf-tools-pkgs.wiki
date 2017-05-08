@@ -15,7 +15,7 @@ Or, you can view the inventor files directly:
 
 ``rosrun urdf_viewer urdf_viewer_node <inventor-file-to-view> --iv``
 
-###Common mesh rotation issue
+### Common mesh rotation issue
 
 If your robot does not look right, you may have to rotate the URDF visuals.
 Please see [this wiki page][mesh_rotation] for more details.
