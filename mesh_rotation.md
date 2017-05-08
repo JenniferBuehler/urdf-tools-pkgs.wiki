@@ -41,7 +41,7 @@ Run the launch file with ``roslaunch <your-package> urdf_viewer.launch``
     <arg name="visual_corr_axis_z" default="0"/>
     <arg name="visual_corr_axis_angle" default="90"/>
 
-	<node name="urdf_viewer" pkg="urdf_viewer" type="urdf_viewer_node" respawn="false"
+    <node name="urdf_viewer" pkg="urdf_viewer" type="urdf_viewer_node" respawn="false"
         output="screen" args="$(arg urdf_file) $(arg from_link)">
         <param name="join_fixed_links" value="$(arg join_fixed_links)"/>
         <param name="rotate_axes_z" value="$(arg rotate_axes_z)"/>
