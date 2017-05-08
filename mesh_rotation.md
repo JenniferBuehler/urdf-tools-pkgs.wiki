@@ -56,7 +56,7 @@ Run the launch file with ``roslaunch <your-package> urdf_viewer.launch``
 </launch>
 ```
 
-###For urdf2inventor
+### For urdf2inventor
 
 Run the following launch file with ``roslaunch <your-package> urdf2inventor.launch``
 
@@ -79,7 +79,7 @@ urdf2inventor.launch:
     <arg name="visual_corr_axis_z" default="0"/>
     <arg name="visual_corr_axis_angle" default="0"/>
 
-	<node name="urdf2inventor" pkg="urdf2inventor" type="urdf2inventor_node" respawn="false"
+     <node name="urdf2inventor" pkg="urdf2inventor" type="urdf2inventor_node" respawn="false"
         output="screen" args="$(arg urdf_file) $(arg output_dir)">
 		<param name="scale_factor" value="$(arg scale_factor)"/>
         <param name="visual_corr_axis_x" value="$(arg visual_corr_axis_x)"/>
