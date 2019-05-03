@@ -39,7 +39,7 @@ Run the launch file with ``roslaunch <your-package> urdf_viewer.launch``
     <arg name="visual_corr_axis_x" default="1"/>
     <arg name="visual_corr_axis_y" default="0"/>
     <arg name="visual_corr_axis_z" default="0"/>
-    <arg name="visual_corr_axis_angle" default="90"/>
+    <arg name="visual_corr_axis_angle" default="0"/>
 
     <node name="urdf_viewer" pkg="urdf_viewer" type="urdf_viewer_node" respawn="false"
         output="screen" args="$(arg urdf_file) $(arg from_link)">
